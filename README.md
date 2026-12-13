@@ -44,3 +44,5 @@ I also experimented with hyperparameter tuning using RandomizedSearchCV, but the
 ## Project files
 
 You can see the notebook by following this link: [Titanic_Machine_Learning_from_Disaster.ipynb](Titanic_Machine_Learning_from_Disaster.ipynb).
+
+In order to run the project, you should download the csv files from the page [here](https://www.kaggle.com/competitions/titanic/data) and save them in a folder named `data/`
